@@ -5,12 +5,24 @@ artifacts:
   agentic-access/amazon-vpc-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/amazon-vpc-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/amazon-vpc-authentication.yml:
     method: derived
     evidence: declared in the artifact
   capabilities/amazon-vpc-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
+  cli/amazon-vpc-cli.yml:
+    method: searched
+    evidence: declared in the artifact
   collections/amazon-vpc-internet-gateways-api.opencollection.json:
     method: derived
     evidence: openapi/amazon-vpc-internet-gateways-api
@@ -53,6 +65,24 @@ artifacts:
   collections/amazon-vpc.postman_collection.json:
     method: derived
     evidence: openapi/amazon-vpc
+  compliance/amazon-vpc-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
+  conformance/amazon-vpc-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  conventions/amazon-vpc-conventions.yml:
+    method: searched
+    evidence: declared in the artifact
+  data-model/amazon-vpc-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  eligibility/amazon-vpc-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
+  errors/amazon-vpc-problem-types.yml:
+    method: derived
+    evidence: declared in the artifact
   examples/amazon-vpc-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -62,6 +92,9 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-vpc-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -158,7 +191,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -227,6 +260,21 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  lifecycle/amazon-vpc-lifecycle.yml:
+    method: searched
+    evidence: declared in the artifact
+  llms/amazon-vpc-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-vpc-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-vpc-mcp.yml:
+    method: searched
+    evidence: declared in the artifact
   openapi/_original/amazon-vpc-openapi.yml:
     method: harvested
     evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
@@ -249,6 +297,12 @@ artifacts:
   openapi/amazon-vpc-vpcs-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  packages/amazon-vpc-packages.yml:
+    method: searched
+    evidence: declared in the artifact
+  patterns/amazon-vpc-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/amazon-vpc-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
@@ -271,9 +325,12 @@ artifacts:
     method: derived
     evidence: openapi/amazon-vpc-vpcs-api
   rate-limits/amazon-vpc-rate-limits.yml:
-    method: generated
+    method: searched
     evidence: declared in the artifact
   rules/amazon-vpc-jsonschema-spectral-rules.yml:
+    method: generated
+    evidence: declared in the artifact
+  rules/amazon-vpc-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-vpc-spectral-rules.yml:
@@ -291,6 +348,27 @@ artifacts:
   sla/amazon-vpc-sla.yml:
     method: generated
     evidence: declared in the artifact
+  terms/amazon-vpc-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-vpc-vendors.yml:
+    method: unknown
+    evidence: no authorship recorded
   vocabulary/amazon-vpc-vocabulary.yaml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-vpc-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-vpc-midway-auth-openid-configuration.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-vpc-repost-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-vpc-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-vpc-well-known.yml:
     method: unknown
     evidence: no authorship recorded
